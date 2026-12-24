@@ -556,6 +556,10 @@
           try { sessionStorage.setItem("kpopmerge_ios_redirected", "1"); } catch (e) {}
           setTimeout(function () { window.location.href = iosHref; }, 700);
         }
+      } else {
+        // Android/PC: Google Play를 강조, App Store는 보조 버튼으로
+        iosBtn.classList.remove("store-btn--primary");
+        iosBtn.classList.add("store-btn--ghost");
       }
     } else if (isIOS) {
       // 아직 iOS 버전이 없을 때 아이폰 사용자에게 안내
