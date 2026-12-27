@@ -2,6 +2,7 @@
 K-pop Merge: Learn Hangul - Privacy Policy & App Site
 
 ## Pages
-- `/` — App info & support contact
+- `/` — Homepage (app facts, FAQ, gameplay clips). Canonical address: https://kpopmerge.vercel.app/ (Vercel project deployed from this repository)
+- `/llms.txt`, `/robots.txt`, `/sitemap.xml` — fact sheet and crawler files for the homepage
 - `/play/` — Link-in-bio download page (bio link for Instagram · TikTok · Threads · YouTube): https://dwkwak.github.io/kpop-merge-site/play/
 - `/privacy-policy.html` — Privacy Policy (URL registered with Google Play — do not rename or move)

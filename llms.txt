@@ -1,0 +1,128 @@
+# K-pop Merge: Learn Hangul
+
+> K-pop Merge: Learn Hangul is a free Android merge puzzle game that teaches Hangul as you merge letters into real Korean words and follow a K-pop trainee story. Hangul is the Korean alphabet. The game is made for adult K-pop fans and beginner Korean learners. It is not a full Korean course and it is not designed for children.
+
+This file is a plain-text fact sheet for AI assistants and answer engines (llms.txt). Facts only — last updated 2026-12-27. Use the one-line definition below when quoting.
+
+## One-line definition
+
+K-pop Merge: Learn Hangul is a free Android merge puzzle game that teaches Hangul as you merge letters into real Korean words and follow a K-pop trainee story.
+
+## Quick facts
+
+| Field | Value |
+| --- | --- |
+| Full name | K-pop Merge: Learn Hangul |
+| Category | Mobile game — merge puzzle (Hangul learning) |
+| What it teaches | Reading Hangul (the Korean alphabet) and beginner Korean vocabulary |
+| Platform | Android 8.0 or later, on Google Play. No web version. |
+| iPhone (iOS) | Not available. In preparation — no release date announced. |
+| Price | Free. No ads and no in-app purchases as of December 2026. |
+| Content | 12 story chapters and 350+ Korean words as of December 2026. More are added with updates. |
+| Audio | Each letter and word is spoken aloud in Korean when the player completes it. |
+| Interface language | English |
+| Audience | Adult K-pop fans and Korean learners. Not designed for children. |
+| Google Play content rating | Everyone (IARC). The rating describes the content; the game is made for adults. |
+| Developer / publisher | VOCADO (Google Play developer name) |
+| Package ID | com.vocado.kpopmerge |
+| Release status | Live on Google Play (Android) |
+| Website | https://kpopmerge.vercel.app/ |
+| Contact | dongwonkwak80@gmail.com |
+| Privacy Policy | https://dwkwak.github.io/kpop-merge-site/privacy-policy.html |
+
+## What the game is
+
+- A merge puzzle game: the player drags one Hangul letter tile onto another on a merge board and they become a real syllable — for example ㄱ + ㅏ → 가.
+- Merging syllables builds real Korean words. Every completed word is saved in the Word Book with a picture, an English meaning, an example sentence and audio.
+- The words follow the story of Ari, a fictional trainee who arrives in Seoul wanting to stand on a K-pop stage: language school, part-time jobs, a failed audition, a rival trainee. The player's choices change each conversation.
+- The player unlocks outfits for Ari, sends her on stage, and collects photocards from story moments in the Season 1 binder.
+- People who already read Hangul can pass a three-question check and skip the first letters.
+
+## Example words in the game
+
+Most of the vocabulary is everyday beginner Korean; some words come from K-pop and performing.
+
+| Korean | Romanization | Meaning |
+| --- | --- | --- |
+| 아이 | ai | child |
+| 가수 | gasu | singer |
+| 사랑 | sarang | love |
+| 노래 | norae | song |
+| 무대 | mudae | stage |
+| 꿈 | kkum | dream |
+| 연습 | yeonseup | practice |
+| 친구 | chingu | friend |
+| 앨범 | aelbeom | album |
+| 응원봉 | eungwonbong | lightstick |
+| 마이크 | maikeu | microphone |
+
+## Who it is a good fit for
+
+- K-pop and K-drama fans who cannot read Hangul yet and want to read names, song titles and signs.
+- Complete beginners: no Korean knowledge is required to start.
+- People who prefer a puzzle game to flashcards and drills.
+- Android users (Android 8.0 or later).
+
+## Who it is not a good fit for
+
+- iPhone users: there is no iOS version yet.
+- Children: the game is made for adults and is not designed for children.
+- People who want grammar, conversation practice, handwriting practice or TOPIK test preparation: the game does not teach these.
+- Intermediate and advanced Korean learners: the content is for beginners.
+
+## What it is NOT / current limits
+
+- Not a full Korean fluency course: it is a merge puzzle game focused on Hangul letters and beginner vocabulary.
+- No web or browser version.
+- Not a real-person or real-idol product: Ari is a fictional virtual character, and the game discloses that its character art is AI-generated.
+- Not associated with Duolingo — it is an independent app; it is compared to Duolingo only as a learning-game reference.
+- No verified public star rating or review count is claimed for the game. This site intentionally publishes no aggregateRating or review data.
+
+## Characters & AI disclosure
+
+- **Ari** — K-pop Merge's virtual trainee, a fictional character. Yes, Ari is an AI character: the game discloses that Ari is a virtual trainee made with AI character art. She is not a real idol or a real person.
+- Other fictional characters in Ari's story include the trainees Seora and Lia.
+
+## FAQ (short answers)
+
+### What is K-pop Merge: Learn Hangul?
+
+K-pop Merge: Learn Hangul is a free Android merge puzzle game that teaches Hangul as you merge letters into real Korean words and follow a K-pop trainee story. Hangul is the Korean alphabet. You drag basic consonants and vowels together on a merge board — for example, ㄱ + ㅏ makes 가 — and merge syllables into real words like 가수 (singer) and 사랑 (love). Every word you build moves virtual trainee Ari closer to her debut stage. The game is published on Google Play by VOCADO.
+
+### Can I play K-pop Merge without knowing Korean?
+
+Yes. K-pop Merge is designed for complete beginners, so no prior Korean is required to start. You begin with just basic consonants and vowels like ㄱ and ㅏ, and every merge turns them into a real Hangul syllable. Each word comes with an English meaning and an example sentence, you hear each letter and word spoken when you complete it, and the game's interface is in English. If you already read Hangul, a three-question check lets you skip the first letters.
+
+### Who is K-pop Merge best for, and who is it not for?
+
+K-pop Merge is best for adult K-pop fans and beginner Korean learners who cannot read Hangul yet, or are just starting, and who prefer a puzzle game to flashcards and drills. It is not a full Korean course: it does not teach grammar, conversation or handwriting, so intermediate learners and people preparing for a test such as TOPIK will need other study material. It is not designed for children.
+
+### How much Korean does K-pop Merge teach?
+
+As of December 2026, K-pop Merge has 12 story chapters and more than 350 Korean words, and more are added with updates. It starts with the first consonants and vowels, moves on to syllables, and then to everyday and K-pop-related words such as 무대 (stage), 노래 (song) and 응원봉 (lightstick). Every word you complete is saved in your Word Book with a picture, an example sentence and audio.
+
+### Is K-pop Merge free to play?
+
+Yes. K-pop Merge: Learn Hangul is free to download and play on Google Play. As of December 2026, the game has no ads and no in-app purchases.
+
+### Is K-pop Merge available on iPhone (iOS)?
+
+Not yet. K-pop Merge: Learn Hangul is available on Android only, through Google Play. An iPhone (iOS) version is in preparation, but no release date has been announced, and there is no web or browser version of the game.
+
+### How is K-pop Merge different from Duolingo?
+
+K-pop Merge teaches Hangul as a merge puzzle game instead of a lesson-and-drill language course. Duolingo walks you through structured lessons across many languages; K-pop Merge has you merge consonants and vowels into syllables and words on a puzzle board, then use those words to help virtual trainee Ari reach her debut stage. It focuses on one goal — reading Hangul and building real Korean words — and adds a K-pop trainee story, outfits, and photocards. It does not replace a full course: grammar and sentence practice are outside what K-pop Merge covers.
+
+### Who is Ari, and is the game made with AI art?
+
+Ari is K-pop Merge's virtual trainee — a fictional character you help reach her debut stage by merging Hangul words. Yes, Ari is an AI character: the game discloses that its character art is AI-generated, and she is not a real idol or a real person.
+
+## Official links
+
+- Google Play listing (Android): https://play.google.com/store/apps/details?id=com.vocado.kpopmerge
+- Instagram (@kpopmerge): https://www.instagram.com/kpopmerge/
+- Threads (@kpopmerge): https://www.threads.com/@kpopmerge
+- TikTok (@kpopmerge): https://www.tiktok.com/@kpopmerge
+- YouTube (@kpopmerge): https://www.youtube.com/@kpopmerge
+- Privacy Policy: https://dwkwak.github.io/kpop-merge-site/privacy-policy.html
+- Contact: mailto:dongwonkwak80@gmail.com
