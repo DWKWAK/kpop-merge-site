@@ -26,7 +26,7 @@ K-pop Merge: Learn Hangul is a free Android merge puzzle game that teaches Hangu
 | Developer / publisher | VOCADO (Google Play developer name) |
 | Package ID | com.vocado.kpopmerge |
 | Release status | Live on Google Play (Android) |
-| Website | https://kpopmerge.vercel.app/ |
+| Website | https://kpopmerge.app/ |
 | Contact | dongwonkwak80@gmail.com |
 | Privacy Policy | https://dwkwak.github.io/kpop-merge-site/privacy-policy.html |
 

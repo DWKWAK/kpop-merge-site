@@ -32,4 +32,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://kpopmerge.vercel.app/sitemap.xml
+Sitemap: https://kpopmerge.app/sitemap.xml
