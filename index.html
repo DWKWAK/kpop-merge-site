@@ -41,6 +41,25 @@
 
   <script>document.documentElement.classList.add('js');</script>
 
+  <!-- Google Analytics 4: web stream "K-pop Merge website" in the same property as the game.
+       There is no consent banner on this page, so analytics cookies stay off by default in the EEA,
+       the UK and Switzerland (cookieless pings only); advertising signals are off everywhere.
+       The privacy policy describes this; change both together. -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XJRKPQZ7VB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted'
+    });
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      region: ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH']
+    });
+    gtag('js', new Date());
+    gtag('config', 'G-XJRKPQZ7VB', { allow_google_signals: false, allow_ad_personalization_signals: false });
+  </script>
+
   <style>
     /* ============================================================
        K-pop Merge: Learn Hangul — Duolingo-inspired one-page mockup
@@ -1186,7 +1205,7 @@
         <img src="assets/kpopmerge_app_icon_512.png" alt="" width="36" height="36" />
         <span class="brand-word">kpop <em>merge</em></span>
       </a>
-      <a class="header-pill" href="https://play.google.com/store/apps/details?id=com.vocado.kpopmerge" target="_blank" rel="noopener">GET THE APP</a>
+      <a class="header-pill" href="https://play.google.com/store/apps/details?id=com.vocado.kpopmerge&amp;utm_source=kpopmerge_site&amp;utm_medium=homepage" data-store="google_play" data-placement="header" target="_blank" rel="noopener">GET THE APP</a>
     </div>
   </header>
 
@@ -1230,7 +1249,7 @@
           <p class="hero-def"><strong>K-pop Merge: Learn Hangul</strong> is a free Android merge puzzle game that teaches Hangul as you merge letters into real Korean words and follow a K-pop trainee story.</p>
 
           <div class="cta-stack">
-            <a class="btn btn-pink" href="https://play.google.com/store/apps/details?id=com.vocado.kpopmerge" target="_blank" rel="noopener">
+            <a class="btn btn-pink" href="https://play.google.com/store/apps/details?id=com.vocado.kpopmerge&amp;utm_source=kpopmerge_site&amp;utm_medium=homepage" data-store="google_play" data-placement="hero" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path fill="currentColor" d="M6.2 3.6c0-.9 1-1.5 1.8-1l12.3 7.6c.8.5.8 1.6 0 2.1L8 20c-.8.5-1.8-.1-1.8-1V3.6Z"/></svg>
               <span>Play on Google Play</span>
             </a>
@@ -1528,7 +1547,7 @@
         <span class="band-eyebrow">K-pop Merge: Learn Hangul</span>
         <h2 id="band-title">Now on Google Play.</h2>
         <p class="band-sub">Free to play. No Korean required to start.</p>
-        <a class="btn btn-pink" href="https://play.google.com/store/apps/details?id=com.vocado.kpopmerge" target="_blank" rel="noopener">
+        <a class="btn btn-pink" href="https://play.google.com/store/apps/details?id=com.vocado.kpopmerge&amp;utm_source=kpopmerge_site&amp;utm_medium=homepage" data-store="google_play" data-placement="bottom_band" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path fill="currentColor" d="M6.2 3.6c0-.9 1-1.5 1.8-1l12.3 7.6c.8.5.8 1.6 0 2.1L8 20c-.8.5-1.8-.1-1.8-1V3.6Z"/></svg>
           <span>Play on Google Play</span>
         </a>
@@ -1649,6 +1668,16 @@
     })();
 
     /* ---------- Gameplay clips: play only while on screen; stay on the poster for reduced-motion users ---------- */
+    /* Store button clicks -> GA4 event "store_click" (params: store, placement). */
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest ? event.target.closest('a[data-store]') : null;
+      if (!link || typeof gtag !== 'function') return;
+      gtag('event', 'store_click', {
+        store: link.getAttribute('data-store'),
+        placement: link.getAttribute('data-placement')
+      });
+    });
+
     (function initPlayClips() {
       const clips = document.querySelectorAll('.play-clip');
       if (!clips.length) return;
