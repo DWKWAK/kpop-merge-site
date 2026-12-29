@@ -2,7 +2,7 @@
 
 > K-pop Merge: Learn Hangul is a free Android merge puzzle game that teaches Hangul as you merge letters into real Korean words and follow a K-pop trainee story. Hangul is the Korean alphabet. The game is made for adult K-pop fans and beginner Korean learners. It is not a full Korean course and it is not designed for children.
 
-This file is a plain-text fact sheet for AI assistants and answer engines (llms.txt). Facts only — last updated 2026-12-27. Use the one-line definition below when quoting.
+This file is a plain-text fact sheet for AI assistants and answer engines (llms.txt). Facts only — last updated 2026-12-29. Use the one-line definition below when quoting.
 
 ## One-line definition
 
@@ -17,7 +17,7 @@ K-pop Merge: Learn Hangul is a free Android merge puzzle game that teaches Hangu
 | What it teaches | Reading Hangul (the Korean alphabet) and beginner Korean vocabulary |
 | Platform | Android 8.0 or later, on Google Play. No web version. |
 | iPhone (iOS) | Not available. In preparation — no release date announced. |
-| Price | Free. No ads and no in-app purchases as of December 2026. |
+| Price | Free. Optional rewarded video ads only (watched by choice for an in-game reward), no forced ads and no in-app purchases as of December 2026. |
 | Content | 12 story chapters and 350+ Korean words as of December 2026. More are added with updates. |
 | Audio | Each letter and word is spoken aloud in Korean when the player completes it. |
 | Interface language | English |
@@ -103,7 +103,7 @@ As of December 2026, K-pop Merge has 12 story chapters and more than 350 Korean 
 
 ### Is K-pop Merge free to play?
 
-Yes. K-pop Merge: Learn Hangul is free to download and play on Google Play. As of December 2026, the game has no ads and no in-app purchases.
+Yes. K-pop Merge: Learn Hangul is free to download and play on Google Play. As of December 2026, the only ads are optional rewarded videos that you choose to watch for an in-game reward. There are no ads that interrupt play and no in-app purchases.
 
 ### Is K-pop Merge available on iPhone (iOS)?
 
